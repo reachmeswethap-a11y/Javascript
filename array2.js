@@ -44,7 +44,6 @@ console.log("Paid amount",finalAmount);
 
 let balance=1000;
 let withdrawAmount=2500;
-
 if(withdrawAmount % 100 ===0 && withdrawAmount <=balance){
     balance=balance-withdrawAmount;
     console.log("Remaining balance:",balance);

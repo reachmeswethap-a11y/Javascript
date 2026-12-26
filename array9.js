@@ -39,4 +39,4 @@ setTimeout(()=>{
   console.log("Middle");
 }, 4000);
 
-console.log("Ending");
+console.log('end');
