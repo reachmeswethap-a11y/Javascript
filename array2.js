@@ -42,7 +42,7 @@ console.log("Paid amount",finalAmount);
 //Task 3
 //ATM withdrawl must be multiple of 100
 
-let balance=10000;
+let balance=1000;
 let withdrawAmount=2500;
 
 if(withdrawAmount % 100 ===0 && withdrawAmount <=balance){
