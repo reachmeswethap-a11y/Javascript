@@ -1,6 +1,6 @@
 // Employee Bonus calculation
 
-let salary=10000;
+let salary=60000;
 let experience=6;
 let rating=9;
 
